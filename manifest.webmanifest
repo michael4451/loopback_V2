@@ -1,0 +1,16 @@
+{
+  "name": "Loopback: networking, web, cloud and security",
+  "short_name": "Loopback",
+  "description": "An offline course with interactive labs on networking, HTTPS, hosting, cloud and cyber security.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef1f5",
+  "theme_color": "#1d4fd7",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
